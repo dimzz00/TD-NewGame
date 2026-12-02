@@ -1,0 +1,1 @@
+# No shrinking rules yet; keep this file so release builds stay configurable.
