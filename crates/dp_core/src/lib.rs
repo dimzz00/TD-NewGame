@@ -1,4 +1,15 @@
-//! Game-agnostic utilities shared by every Dead Perimeter crate.
-//!
-//! Phase 1 adds the concrete modules: big numbers, timers, event bus, state
-//! machines, object pools, grids, math, seeded RNG and clocks.
+//! `dp_core` public API.
+
+pub mod big_num;
+pub mod clock;
+pub mod error;
+pub mod event_bus;
+pub mod grid;
+pub mod locale;
+pub mod math;
+pub mod pool;
+pub mod rng;
+pub mod state_machine;
+pub mod timer;
+
+pub use error::{CoreError, CoreResult};

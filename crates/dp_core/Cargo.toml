@@ -9,6 +9,9 @@ repository.workspace = true
 description = "Game-agnostic reusable utilities for Dead Perimeter."
 
 [dependencies]
+rand = "0.9"
+rand_chacha = "0.9"
+thiserror.workspace = true
 
 [lints]
 workspace = true

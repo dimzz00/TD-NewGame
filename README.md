@@ -33,7 +33,12 @@ cargo run -p dp_game          # jalankan di desktop
 cargo test --workspace
 cargo fmt --all --check
 cargo clippy --workspace --all-targets -- -D warnings
+cargo llvm-cov -p dp_core --summary-only   # cek cakupan (target >80%)
 ```
+
+`dp_core` (Fase 1) menyediakan: `big_num`, `timer`, `event_bus`,
+`state_machine`, `pool`, `grid` (A*), `math`, `rng`, `clock`, `error`, dan
+`locale`.
 
 ### Android
 
