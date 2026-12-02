@@ -1,0 +1,56 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+authors = ["Dead Perimeter Team"]
+repository = "https://github.com/dimzz00/TD-NewGame"
+
+[workspace.dependencies]
+dp_core = { path = "crates/dp_core" }
+dp_domain = { path = "crates/dp_domain" }
+dp_application = { path = "crates/dp_application" }
+dp_infra = { path = "crates/dp_infra" }
+dp_ui_kit = { path = "crates/dp_ui_kit" }
+
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+
+# Curated Bevy feature set: 2D + UI, no audio/gamepad yet so the desktop build
+# does not need ALSA/libudev development headers. Audio arrives with F-12.
+bevy = { version = "0.20.1", default-features = false, features = [
+  "std",
+  "async_executor",
+  "bevy_asset",
+  "bevy_log",
+  "bevy_state",
+  "reflect_auto_register",
+  "bevy_winit",
+  "default_font",
+  "multi_threaded",
+  "x11",
+  "wayland",
+  "2d_bevy_render",
+  "ui_bevy_render",
+  "android-game-activity",
+] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+dbg_macro = "deny"
+todo = "warn"
+unimplemented = "warn"
+
+[profile.dev]
+# Keep iteration fast on laptops; dependency code is still optimized a little.
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3

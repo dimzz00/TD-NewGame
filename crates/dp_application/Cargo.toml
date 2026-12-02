@@ -1,0 +1,16 @@
+[package]
+name = "dp_application"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Use cases and orchestration for Dead Perimeter."
+
+[dependencies]
+dp_core.workspace = true
+dp_domain.workspace = true
+
+[lints]
+workspace = true

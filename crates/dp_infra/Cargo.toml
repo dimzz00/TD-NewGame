@@ -1,0 +1,17 @@
+[package]
+name = "dp_infra"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Adapters for persistence, data loading, clock and RNG."
+
+[dependencies]
+dp_core.workspace = true
+dp_domain.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

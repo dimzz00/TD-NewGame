@@ -1,0 +1,15 @@
+[package]
+name = "dp_domain"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Pure game rules and entities for Dead Perimeter."
+
+[dependencies]
+dp_core.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,26 @@
+[package]
+name = "dp_game"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Bevy presentation adapter and entry point for Dead Perimeter."
+
+[lib]
+name = "dp_game"
+crate-type = ["rlib", "cdylib", "staticlib"]
+
+[[bin]]
+name = "dead-perimeter"
+path = "src/main.rs"
+
+[dependencies]
+bevy.workspace = true
+dp_application.workspace = true
+dp_infra.workspace = true
+dp_ui_kit.workspace = true
+
+[lints]
+workspace = true

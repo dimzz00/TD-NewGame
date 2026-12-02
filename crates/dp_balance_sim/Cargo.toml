@@ -1,0 +1,16 @@
+[package]
+name = "dp_balance_sim"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Headless balancing simulator for Dead Perimeter."
+
+[dependencies]
+dp_core.workspace = true
+dp_domain.workspace = true
+
+[lints]
+workspace = true

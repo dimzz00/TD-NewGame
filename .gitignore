@@ -1,0 +1,28 @@
+# Rust build output
+/target/
+**/*.rs.bk
+*.pdb
+
+# Android / Gradle
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/local.properties
+mobile/android/app/src/main/jniLibs/
+*.apk
+*.aab
+
+# iOS
+mobile/ios/build/
+mobile/ios/*.xcodeproj/
+mobile/ios/DerivedData/
+mobile/ios/*.xcworkspace/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Superpowers scratch workspace (ledger, briefs)
+.superpowers/
