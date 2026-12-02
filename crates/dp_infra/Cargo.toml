@@ -11,6 +11,8 @@ description = "Adapters for persistence, data loading, clock and RNG."
 [dependencies]
 dp_core.workspace = true
 dp_domain.workspace = true
+ron.workspace = true
+serde.workspace = true
 thiserror.workspace = true
 
 [lints]

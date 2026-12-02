@@ -40,6 +40,19 @@ cargo llvm-cov -p dp_core --summary-only   # cek cakupan (target >80%)
 `state_machine`, `pool`, `grid` (A*), `math`, `rng`, `clock`, `error`, dan
 `locale`.
 
+`dp_domain` (Fase 2) menyediakan konten RON, ekonomi, tower/zombie/wave,
+skill aktif, dan simulasi battle fixed-timestep.
+
+### Simulator balancing
+
+```sh
+cargo run -p dp_balance_sim -- --stage 1-1 --seeds 20
+cargo run -p dp_balance_sim --example debug_stage -- 3
+```
+
+Simulator memuat `data/`, menjalankan stage dengan auto-pilot, lalu mencetak
+win rate, wave tercapai, kill, scrap, dan sisa HP base.
+
 ### Android
 
 ```sh

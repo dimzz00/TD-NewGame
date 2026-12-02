@@ -19,6 +19,7 @@ dp_ui_kit = { path = "crates/dp_ui_kit" }
 
 serde = { version = "1", features = ["derive"] }
 thiserror = "2"
+ron = "0.12"
 
 # Curated Bevy feature set: 2D + UI, no audio/gamepad yet so the desktop build
 # does not need ALSA/libudev development headers. Audio arrives with F-12.

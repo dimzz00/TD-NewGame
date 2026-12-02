@@ -1,0 +1,186 @@
+// Stage layouts and wave composition for chapter 1.
+// Paths are grid waypoints; lanes merge at the base tile.
+(
+    stages: [
+        (
+            chapter: 1,
+            stage: 1,
+            base_hp: 100.0,
+            paths: [
+                [(4, 0), (4, 3), (2, 3), (2, 7), (7, 7), (7, 11), (4, 11), (4, 13)],
+            ],
+            slots: [(3, 1), (5, 2), (1, 3), (3, 5), (1, 7), (5, 6), (8, 8), (6, 10), (3, 11), (5, 12)],
+            waves: [
+                (index: 1, spawns: [
+                    (zombie: "walker", count: 6, interval: 0.8, delay: 0.0, lane: 0),
+                ]),
+                (index: 2, spawns: [
+                    (zombie: "walker", count: 8, interval: 0.8, delay: 0.0, lane: 0),
+                ]),
+                (index: 3, spawns: [
+                    (zombie: "walker", count: 8, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 3, interval: 0.6, delay: 1.5, lane: 0),
+                ]),
+                (index: 4, spawns: [
+                    (zombie: "walker", count: 8, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 5, interval: 0.6, delay: 1.5, lane: 0),
+                ]),
+                (index: 5, spawns: [
+                    (zombie: "walker", count: 10, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 5, interval: 0.6, delay: 1.5, lane: 0),
+                ]),
+                (index: 6, spawns: [
+                    (zombie: "walker", count: 10, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 6, interval: 0.6, delay: 1.5, lane: 0),
+                    (zombie: "brute", count: 1, interval: 2.0, delay: 3.0, lane: 0),
+                ]),
+                (index: 7, spawns: [
+                    (zombie: "walker", count: 10, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 8, interval: 0.6, delay: 1.5, lane: 0),
+                    (zombie: "brute", count: 2, interval: 2.0, delay: 3.0, lane: 0),
+                ]),
+                (index: 8, spawns: [
+                    (zombie: "walker", count: 12, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 8, interval: 0.6, delay: 1.5, lane: 0),
+                    (zombie: "brute", count: 2, interval: 2.0, delay: 3.0, lane: 0),
+                ]),
+                (index: 9, spawns: [
+                    (zombie: "walker", count: 12, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 10, interval: 0.6, delay: 1.5, lane: 0),
+                    (zombie: "brute", count: 3, interval: 2.0, delay: 3.0, lane: 0),
+                ]),
+                (index: 10, spawns: [
+                    (zombie: "walker", count: 15, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 12, interval: 0.6, delay: 1.5, lane: 0),
+                    (zombie: "brute", count: 4, interval: 2.0, delay: 3.0, lane: 0),
+                ]),
+            ],
+        ),
+        (
+            chapter: 1,
+            stage: 2,
+            base_hp: 150.0,
+            paths: [
+                [(0, 0), (0, 4), (3, 4), (3, 8), (4, 8), (4, 13)],
+                [(8, 0), (8, 4), (5, 4), (5, 8), (4, 8), (4, 13)],
+            ],
+            slots: [(2, 2), (6, 2), (1, 6), (7, 6), (2, 9), (6, 10), (3, 12), (5, 11), (1, 2), (7, 2)],
+            waves: [
+                (index: 1, spawns: [
+                    (zombie: "walker", count: 6, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 3, interval: 0.6, delay: 1.5, lane: 1),
+                ]),
+                (index: 2, spawns: [
+                    (zombie: "walker", count: 6, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 3, interval: 0.6, delay: 1.5, lane: 1),
+                    (zombie: "crawler", count: 3, interval: 0.7, delay: 3.0, lane: 0),
+                ]),
+                (index: 3, spawns: [
+                    (zombie: "walker", count: 8, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 4, interval: 0.6, delay: 1.5, lane: 1),
+                    (zombie: "crawler", count: 3, interval: 0.7, delay: 3.0, lane: 0),
+                    (zombie: "spitter", count: 1, interval: 2.5, delay: 4.5, lane: 1),
+                ]),
+                (index: 4, spawns: [
+                    (zombie: "walker", count: 8, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "brute", count: 1, interval: 2.0, delay: 1.5, lane: 1),
+                    (zombie: "spitter", count: 2, interval: 2.5, delay: 3.0, lane: 0),
+                ]),
+                (index: 5, spawns: [
+                    (zombie: "runner", count: 6, interval: 0.6, delay: 0.0, lane: 0),
+                    (zombie: "crawler", count: 6, interval: 0.7, delay: 1.5, lane: 1),
+                ]),
+                (index: 6, spawns: [
+                    (zombie: "walker", count: 10, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "brute", count: 2, interval: 2.0, delay: 1.5, lane: 1),
+                    (zombie: "spitter", count: 2, interval: 2.5, delay: 3.0, lane: 0),
+                ]),
+                (index: 7, spawns: [
+                    (zombie: "crawler", count: 8, interval: 0.7, delay: 0.0, lane: 0),
+                    (zombie: "bloater", count: 1, interval: 2.5, delay: 1.5, lane: 1),
+                    (zombie: "walker", count: 8, interval: 0.8, delay: 3.0, lane: 0),
+                ]),
+                (index: 8, spawns: [
+                    (zombie: "walker", count: 12, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "brute", count: 2, interval: 2.0, delay: 1.5, lane: 1),
+                    (zombie: "spitter", count: 2, interval: 2.5, delay: 3.0, lane: 0),
+                ]),
+                (index: 9, spawns: [
+                    (zombie: "runner", count: 8, interval: 0.6, delay: 0.0, lane: 0),
+                    (zombie: "crawler", count: 10, interval: 0.7, delay: 1.5, lane: 1),
+                    (zombie: "bloater", count: 2, interval: 2.5, delay: 3.0, lane: 0),
+                ]),
+                (index: 10, spawns: [
+                    (zombie: "walker", count: 12, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "brute", count: 2, interval: 2.0, delay: 1.5, lane: 1),
+                    (zombie: "bloater", count: 2, interval: 2.5, delay: 3.0, lane: 0),
+                    (zombie: "spitter", count: 2, interval: 2.5, delay: 4.5, lane: 1),
+                ]),
+            ],
+        ),
+        (
+            chapter: 1,
+            stage: 3,
+            base_hp: 240.0,
+            paths: [
+                [(1, 0), (1, 3), (0, 3), (0, 6), (4, 6), (4, 13)],
+                [(4, 0), (4, 3), (4, 6), (4, 13)],
+                [(7, 0), (7, 3), (8, 3), (8, 6), (4, 6), (4, 13)],
+            ],
+            slots: [(2, 1), (6, 1), (2, 4), (6, 4), (3, 8), (5, 9), (2, 10), (6, 10), (3, 12), (5, 12), (3, 7), (5, 7)],
+            waves: [
+                (index: 1, spawns: [
+                    (zombie: "walker", count: 10, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "runner", count: 6, interval: 0.6, delay: 1.5, lane: 1),
+                    (zombie: "crawler", count: 4, interval: 0.7, delay: 3.0, lane: 2),
+                ]),
+                (index: 2, spawns: [
+                    (zombie: "walker", count: 12, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "spitter", count: 3, interval: 2.5, delay: 1.5, lane: 1),
+                    (zombie: "armored", count: 1, interval: 2.0, delay: 3.0, lane: 2),
+                ]),
+                (index: 3, spawns: [
+                    (zombie: "armored", count: 2, interval: 2.0, delay: 0.0, lane: 0),
+                    (zombie: "brute", count: 2, interval: 2.0, delay: 1.5, lane: 1),
+                    (zombie: "screamer", count: 1, interval: 3.0, delay: 3.0, lane: 2),
+                ]),
+                (index: 4, spawns: [
+                    (zombie: "crawler", count: 10, interval: 0.7, delay: 0.0, lane: 0),
+                    (zombie: "bloater", count: 2, interval: 2.5, delay: 1.5, lane: 1),
+                    (zombie: "screamer", count: 2, interval: 3.0, delay: 3.0, lane: 2),
+                ]),
+                (index: 5, spawns: [
+                    (zombie: "walker", count: 20, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "armored", count: 3, interval: 2.0, delay: 1.5, lane: 1),
+                    (zombie: "spitter", count: 4, interval: 2.5, delay: 3.0, lane: 2),
+                ]),
+                (index: 6, spawns: [
+                    (zombie: "brute", count: 4, interval: 2.0, delay: 0.0, lane: 0),
+                    (zombie: "screamer", count: 2, interval: 3.0, delay: 1.5, lane: 1),
+                    (zombie: "bloater", count: 2, interval: 2.5, delay: 3.0, lane: 2),
+                ]),
+                (index: 7, spawns: [
+                    (zombie: "runner", count: 15, interval: 0.6, delay: 0.0, lane: 0),
+                    (zombie: "crawler", count: 15, interval: 0.7, delay: 1.5, lane: 1),
+                    (zombie: "armored", count: 4, interval: 2.0, delay: 3.0, lane: 2),
+                ]),
+                (index: 8, spawns: [
+                    (zombie: "bloater", count: 4, interval: 2.5, delay: 0.0, lane: 0),
+                    (zombie: "spitter", count: 5, interval: 2.5, delay: 1.5, lane: 1),
+                    (zombie: "screamer", count: 3, interval: 3.0, delay: 3.0, lane: 2),
+                ]),
+                (index: 9, spawns: [
+                    (zombie: "walker", count: 18, interval: 0.8, delay: 0.0, lane: 0),
+                    (zombie: "brute", count: 4, interval: 2.0, delay: 1.5, lane: 1),
+                    (zombie: "armored", count: 4, interval: 2.0, delay: 3.0, lane: 2),
+                ]),
+                (index: 10, spawns: [
+                    (zombie: "hollow_herald", count: 1, interval: 0.0, delay: 0.0, lane: 0),
+                    (zombie: "walker", count: 12, interval: 0.8, delay: 1.5, lane: 1),
+                    (zombie: "runner", count: 8, interval: 0.6, delay: 3.0, lane: 2),
+                    (zombie: "brute", count: 2, interval: 2.0, delay: 4.5, lane: 0),
+                ]),
+            ],
+        ),
+    ],
+)

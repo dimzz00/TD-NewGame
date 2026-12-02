@@ -1,0 +1,41 @@
+// Active skills. `effect` is applied at the tapped grid position.
+(
+    skills: [
+        (
+            id: "airstrike",
+            name_key: "skill.airstrike",
+            cooldown: 45.0,
+            effect: (
+                kind: Airstrike,
+                radius: 3.0,
+                damage: 400.0,
+                multiplier: 1.0,
+                seconds: 0.0,
+            ),
+        ),
+        (
+            id: "flare",
+            name_key: "skill.flare",
+            cooldown: 30.0,
+            effect: (
+                kind: Slow,
+                radius: 4.0,
+                damage: 0.0,
+                multiplier: 0.5,
+                seconds: 6.0,
+            ),
+        ),
+        (
+            id: "barricade",
+            name_key: "skill.barricade",
+            cooldown: 40.0,
+            effect: (
+                kind: Stun,
+                radius: 3.0,
+                damage: 0.0,
+                multiplier: 0.0,
+                seconds: 2.5,
+            ),
+        ),
+    ],
+)

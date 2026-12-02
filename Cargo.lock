@@ -2098,6 +2098,7 @@ version = "0.1.0"
 dependencies = [
  "dp_core",
  "dp_domain",
+ "dp_infra",
 ]
 
 [[package]]
@@ -2114,6 +2115,8 @@ name = "dp_domain"
 version = "0.1.0"
 dependencies = [
  "dp_core",
+ "serde",
+ "thiserror 2.0.21",
 ]
 
 [[package]]
@@ -2132,6 +2135,8 @@ version = "0.1.0"
 dependencies = [
  "dp_core",
  "dp_domain",
+ "ron",
+ "serde",
  "thiserror 2.0.21",
 ]
 

@@ -10,6 +10,8 @@ description = "Pure game rules and entities for Dead Perimeter."
 
 [dependencies]
 dp_core.workspace = true
+serde.workspace = true
+thiserror.workspace = true
 
 [lints]
 workspace = true

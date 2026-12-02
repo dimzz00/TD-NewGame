@@ -1,0 +1,24 @@
+// Global tuning values. Every number the simulation uses lives here or in the
+// other data files; the engine code contains no balance magic numbers.
+(
+    simulation_hz: 30,
+    grid_width: 9,
+    grid_height: 14,
+    waves_per_stage: 10,
+    starting_scrap: 900.0,
+    starting_fuel: 500.0,
+    starting_medkits: 2,
+    base_hp: 100.0,
+    intermission_seconds: 3.0,
+    max_battle_seconds: 1200.0,
+    upgrade_cost_growth: 1.15,
+    upgrade_stat_growth: 1.15,
+    armor_softening: 100.0,
+    chain_damage_falloff: 0.7,
+    offline_cap_seconds: 28800.0,
+    offline_efficiency: 0.5,
+    prestige_scrap_divisor: 1000000.0,
+    prestige_bonus_per_point: 0.1,
+    auto_skill_min_targets: 5,
+    boss_phase_speed_bonus: 0.2,
+)

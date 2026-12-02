@@ -8,9 +8,18 @@ authors.workspace = true
 repository.workspace = true
 description = "Headless balancing simulator for Dead Perimeter."
 
+[lib]
+name = "dp_balance_sim"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dp_balance_sim"
+path = "src/main.rs"
+
 [dependencies]
 dp_core.workspace = true
 dp_domain.workspace = true
+dp_infra.workspace = true
 
 [lints]
 workspace = true
